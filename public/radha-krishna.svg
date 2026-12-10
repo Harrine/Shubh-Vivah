@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 700" role="img" aria-label="Decorative Radha and Krishna inspired illustration">
+<defs><linearGradient id="g" x2="0" y2="1"><stop stop-color="#d8b66d"/><stop offset="1" stop-color="#9b603e"/></linearGradient><linearGradient id="b" x2="1" y2="1"><stop stop-color="#276e78"/><stop offset="1" stop-color="#123c50"/></linearGradient><linearGradient id="p" x2="1" y2="1"><stop stop-color="#f0c4bd"/><stop offset="1" stop-color="#b66c75"/></linearGradient></defs>
+<path d="M70 640 Q310 580 550 640" fill="none" stroke="#c5a15b" stroke-width="2"/><path d="M85 610 Q310 560 535 610" fill="none" stroke="#c5a15b" stroke-dasharray="3 8"/>
+<path d="M110 560 Q80 390 145 190 Q190 80 310 58 Q430 80 475 190 Q540 390 510 560" fill="#ead9b7" opacity=".5" stroke="#c5a15b" stroke-width="3"/><path d="M132 558 Q112 390 165 210 Q205 112 310 90 Q415 112 455 210 Q508 390 488 558" fill="none" stroke="#b78d4d" stroke-width="2"/>
+<g fill="#c5a15b"><circle cx="310" cy="74" r="7"/><circle cx="160" cy="205" r="5"/><circle cx="460" cy="205" r="5"/><circle cx="119" cy="390" r="5"/><circle cx="501" cy="390" r="5"/></g>
+<!-- Krishna -->
+<path d="M265 220 Q245 166 286 137 Q330 111 365 151 Q393 182 368 234" fill="url(#b)" stroke="#8c623e" stroke-width="3"/>
+<ellipse cx="320" cy="207" rx="49" ry="61" fill="#286c78"/><path d="M274 202 Q280 146 330 150 Q366 155 370 198 Q344 179 326 183 Q302 164 274 202" fill="#174653"/>
+<path d="M278 160 Q300 112 339 127 Q363 136 373 169 Q340 149 316 164Z" fill="url(#g)" stroke="#9b6d36" stroke-width="3"/>
+<path d="M326 125 Q318 70 348 44 Q370 88 351 128" fill="#28766f" stroke="#b28a4c" stroke-width="3"/><path d="M348 45 Q375 54 369 88 Q357 74 348 45" fill="#2c8b7d"/><path d="M348 45 Q328 59 333 87 Q344 72 348 45" fill="#175b60"/>
+<path d="M286 205 Q299 198 310 207 M334 207 Q346 198 357 205" stroke="#33251f" stroke-width="3" fill="none"/><circle cx="303" cy="207" r="3" fill="#241b18"/><circle cx="344" cy="207" r="3" fill="#241b18"/><path d="M319 211 Q312 225 324 226" stroke="#173e48" stroke-width="2" fill="none"/><path d="M309 240 Q326 250 342 238" stroke="#f3c6a8" stroke-width="2" fill="none"/>
+<path d="M275 266 Q320 244 368 266 L414 500 Q344 548 239 500Z" fill="url(#b)" stroke="#c5a15b" stroke-width="4"/><path d="M279 280 Q320 309 365 280 M250 470 Q322 510 402 470" fill="none" stroke="#d9b76c" stroke-width="5"/><path d="M287 280 L350 486 M355 280 L290 486" stroke="#c5a15b" stroke-width="2" opacity=".7"/>
+<!-- flute -->
+<path d="M248 315 Q330 290 425 320" stroke="#b98745" stroke-width="9" stroke-linecap="round"/><path d="M275 311 l-2 9 M302 305 l-2 9 M375 308 l-2 9 M401 315 l-2 9" stroke="#fff0c4" stroke-width="3"/>
+<!-- Radha -->
+<path d="M150 247 Q153 168 217 151 Q272 153 283 220" fill="#9e5665" stroke="#a87a48" stroke-width="3"/><ellipse cx="208" cy="225" rx="45" ry="58" fill="#d99c83"/>
+<path d="M165 222 Q164 166 218 166 Q253 171 258 218 Q229 194 207 199 Q186 190 165 222" fill="#38242a"/>
+<path d="M169 174 Q190 121 237 144 Q259 154 268 192 Q228 167 204 179Z" fill="url(#g)" stroke="#a77d3d" stroke-width="3"/>
+<path d="M172 216 Q184 209 194 217 M222 217 Q234 209 245 216" stroke="#42252a" stroke-width="3" fill="none"/><circle cx="188" cy="218" r="3" fill="#2d1e1b"/><circle cx="235" cy="218" r="3" fill="#2d1e1b"/><path d="M207 220 l-4 14 9 1 M196 244 Q211 253 225 243" stroke="#9a4f53" stroke-width="2" fill="none"/>
+<path d="M157 278 Q205 252 255 281 L293 506 Q213 553 111 500Z" fill="url(#p)" stroke="#c5a15b" stroke-width="4"/><path d="M158 291 Q211 325 261 289 M128 477 Q209 519 281 476" fill="none" stroke="#c5a15b" stroke-width="5"/><path d="M162 297 L220 491 M248 296 L181 490" stroke="#fff0d2" stroke-width="3" opacity=".7"/>
+<!-- ornaments and lotus -->
+<g fill="none" stroke="#c5a15b" stroke-width="3"><path d="M190 280 Q210 300 231 280 M299 270 Q320 292 343 270"/><path d="M199 263 q10 16 20 0 q10 16 20 0"/><path d="M305 255 q15 19 30 0"/></g>
+<g transform="translate(310 575)" fill="#d98e9d" stroke="#b47d52" stroke-width="2"><path d="M0 25 Q-54 -8 -38 -44 Q-7 -28 0 25"/><path d="M0 25 Q54 -8 38 -44 Q7 -28 0 25"/><path d="M0 25 Q-25 -40 0 -58 Q25 -40 0 25"/><path d="M-48 25 Q0 4 48 25 Q30 60 -30 60Z" fill="#e9b5ad"/></g>
+<g fill="#c5a15b"><circle cx="110" cy="540" r="4"/><circle cx="500" cy="540" r="4"/><circle cx="145" cy="590" r="3"/><circle cx="475" cy="590" r="3"/></g>
+<g fill="none" stroke="#c5a15b" stroke-width="2"><path d="M65 450 q-35 -30 0 -60 q35 30 0 60 M555 450 q-35 -30 0 -60 q35 30 0 60"/><path d="M70 480 q-28 -20 -48 0 q20 28 48 0 M550 480 q28 -20 48 0 q-20 28 -48 0"/></g>
+</svg>
