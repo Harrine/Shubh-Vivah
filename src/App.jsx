@@ -30,7 +30,7 @@ function Hero() {
   return <section className="hero" id="home">
     <div className="hero-topline"><span>॥ श्री गणेशाय नमः ॥</span><span>{wedding.dateLabel}</span></div>
     <div className="hero-frame">
-      <div className="hero-art"><div className="art-halo"></div><img src="/radha-krishna.svg" alt="Traditional-inspired illustration of Radha and Krishna beneath a flowering arch" /><span className="art-caption">प्रेम • भक्ति • मंगल</span></div>
+      <div className="hero-art"><div className="art-halo"></div><img src="/radhakrish.png" alt="Traditional-inspired illustration of Radha and Krishna beneath a flowering arch" /><span className="art-caption">प्रेम • भक्ति • मंगल</span></div>
       <div className="hero-copy">
         <p className="eyebrow">WITH THE DIVINE BLESSINGS OF RADHA & KRISHNA</p>
         <p className="ganesh">वक्रतुण्ड महाकाय सूर्यकोटि समप्रभ</p>
