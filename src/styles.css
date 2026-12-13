@@ -280,6 +280,14 @@ textarea {
     margin-top: 15px
 }
 
+.petals {
+    position: fixed;
+    inset: 0;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 10
+}
+
 .hero-bottom {
     max-width: 1120px;
     margin: 0 auto;

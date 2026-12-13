@@ -125,11 +125,6 @@ function Hero() {
         </div>
       </div>
       {/* <div className="hero-bottom"><span>AN INVITATION FILLED WITH LOVE</span><span>✦</span><span>GUJARATI WEDDING CELEBRATION</span></div> */}
-      <div className="petals" aria-hidden="true">
-        {Array.from({ length: 13 }, (_, i) => (
-          <i key={i} style={{ "--i": i }} />
-        ))}
-      </div>
     </section>
   );
 }
@@ -947,6 +942,11 @@ export default function App() {
   return (
     <>
       <Header />
+      <div className="petals" aria-hidden="true">
+        {Array.from({ length: 13 }, (_, i) => (
+          <i key={i} style={{ "--i": i }} />
+        ))}
+      </div>
       <main>
         <Hero />
         <Invitation />
