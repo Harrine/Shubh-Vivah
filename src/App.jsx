@@ -665,7 +665,7 @@ function Celebrations() {
         </div>
         <i></i>
       </div>
-      <div className="events-grid">
+      <div className="events-grid day-two-events">
         {wedding.events.slice(3).map((e, i) => (
           <EventCard event={e} index={i + 3} key={e.name} />
         ))}
@@ -891,21 +891,53 @@ function Footer() {
 
 function MusicToggle() {
   const [playing, setPlaying] = useState(false);
+  const [needsInteraction, setNeedsInteraction] = useState(false);
   const audioRef = React.useRef(null);
+
+  useEffect(() => {
+    const audio = audioRef.current;
+    if (!audio) return;
+
+    let cancelled = false;
+    audio.play().then(() => {
+      if (!cancelled) {
+        setPlaying(true);
+        setNeedsInteraction(false);
+      }
+    }).catch((error) => {
+      if (cancelled) return;
+      setPlaying(false);
+      if (error.name === "NotAllowedError") {
+        setNeedsInteraction(true);
+      } else {
+        console.error("Unable to start wedding music.", error);
+      }
+    });
+
+    return () => {
+      cancelled = true;
+      audio.pause();
+    };
+  }, []);
+
   const toggle = async () => {
     if (!audioRef.current) return;
     if (playing) {
       audioRef.current.pause();
       setPlaying(false);
+      setNeedsInteraction(false);
     } else {
       try {
         await audioRef.current.play();
         setPlaying(true);
-      } catch {
+        setNeedsInteraction(false);
+      } catch (error) {
         setPlaying(false);
-        alert(
-          "Add your licensed instrumental track at public/music/soft-flute.mp3 to enable music.",
-        );
+        if (error.name === "NotAllowedError") {
+          setNeedsInteraction(true);
+        } else {
+          console.error("Unable to play wedding music.", error);
+        }
       }
     }
   };
@@ -918,7 +950,7 @@ function MusicToggle() {
         aria-label={playing ? "Pause music" : "Play music"}
       >
         {playing ? <Volume2 size={17} /> : <VolumeX size={17} />}
-        <span>{playing ? "Music on" : "Music off"}</span>
+        <span>{playing ? "Music on" : needsInteraction ? "Tap for music" : "Music off"}</span>
       </button>
     </>
   );
