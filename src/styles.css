@@ -111,7 +111,17 @@ textarea {
     border: 1px solid rgba(197, 161, 91, .4)
 }
 
-.hero-topline,
+.hero-topline{
+    position: relative;
+    z-index: 2;
+    display: flex;
+    justify-content: space-between;
+    color: #92764a;
+    font-size:15px;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+   
+}
 .hero-bottom {
     position: relative;
     z-index: 2;
@@ -120,13 +130,15 @@ textarea {
     color: #92764a;
     font-size: 9px;
     letter-spacing: 2px;
-    text-transform: uppercase
+    text-transform: uppercase;
+    /* margin-bottom: 0.5rem; */
 }
 
 .hero-topline span:first-child,
 .ganesh,
 .small-blessing {
-    font-family: 'Noto Serif Devanagari', serif
+    font-family: 'Noto Serif Devanagari', serif;
+    font-size: 20px;
 }
 
 .hero-frame {
@@ -193,7 +205,7 @@ textarea {
 }
 
 .eyebrow {
-    font-size: 9px;
+    font-size: 15px;
     letter-spacing: 2.5px;
     color: #9b8050;
     font-weight: 600
@@ -204,7 +216,7 @@ textarea {
 }
 
 .ganesh {
-    font-size: 16px;
+    font-size: 24px;
     color: #9b8050;
     margin: 30px 0 8px
 }
@@ -213,6 +225,7 @@ textarea {
     font: 600 clamp(62px, 8vw, 105px)/.95 'Noto Serif Devanagari', serif;
     color: var(--maroon);
     margin: 0;
+    margin-top:35px;
     text-shadow: 1px 2px #ead8b4
 }
 
@@ -237,7 +250,7 @@ textarea {
 }
 
 .hero-message {
-    font: 14px/1.9 'Cormorant Garamond', serif;
+    font: 19px/1.9 'Cormorant Garamond', serif;
     color: #796655
 }
 
@@ -269,7 +282,8 @@ textarea {
 
 .hero-bottom {
     max-width: 1120px;
-    margin: 0 auto
+    margin: 0 auto;
+    /* margin-bottom: 0.5rem; */
 }
 
 .petals i {
@@ -925,7 +939,7 @@ textarea {
 }
 
 .footer-art img {
-    width: 100%
+    width: 111%
 }
 
 .footer h2 {
@@ -992,16 +1006,12 @@ textarea {
 @media(max-width:800px) {
     .topbar {
         height: 66px;
-        padding: 0 22px
+        padding: 0 22px;
+        justify-content: center
     }
 
+    .brand small,
     .topbar nav {
-        gap: 13px;
-        font-size: 9px
-    }
-
-    .topbar nav a:nth-child(1),
-    .topbar nav a:nth-child(3) {
         display: none
     }
 
@@ -1035,7 +1045,8 @@ textarea {
 
     .hero-bottom {
         font-size: 7px;
-        letter-spacing: 1px
+        letter-spacing: 1px;
+        /* margin-bottom: 0.5rem; */
     }
 
     .section {
@@ -1094,8 +1105,9 @@ textarea {
     }
 
     .hero-topline {
-        font-size: 7px;
-        letter-spacing: 1px
+        font-size: 8.5px;
+        letter-spacing: 1px;
+        font-weight: 600
     }
 
     .hero-art {
@@ -1103,16 +1115,19 @@ textarea {
     }
 
     .hero h1 {
-        font-size: 66px
+        margin-top: 18px;
+        font-size: 66px;
     }
 
     .name-lockup {
         font-size: 28px;
-        gap: 12px
+        gap: 12px;
+        margin-top: 15px;
     }
 
     .hero-message {
-        font-size: 13px
+        font-size: 13px;
+        margin-top: -13px;
     }
 
     .ornament-heading {

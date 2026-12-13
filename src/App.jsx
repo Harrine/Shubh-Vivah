@@ -23,7 +23,9 @@ function Reveal({ children, className = "" }) {
 function Ornament({ children }) { return <div className="ornament-heading"><span></span><b>{children}</b><span></span></div>; }
 
 function Header() {
-  return <header className="topbar"><a className="brand" href="#home">शुभ विवाह <small>THE WEDDING CELEBRATION</small></a><nav><a href="#invitation">Invitation</a><a href="#celebrations">Celebrations</a><a href="#venue">Venue</a><a className="nav-rsvp" href="#rsvp">RSVP <ArrowUpRight size={14}/></a></nav></header>;
+  return <header className="topbar"><a className="brand" href="#home">Dodiya Family<small>THE WEDDING CELEBRATION</small></a><nav><a href="#invitation">Invitation</a><a href="#celebrations">Celebrations</a><a href="#venue">Venue</a><a className="nav-rsvp" href="#rsvp">RSVP <ArrowUpRight size={14}/></a></nav></header>;
+
+  // return <header className="topbar"><a className="brand" href="#home">शुभ विवाह <small>THE WEDDING CELEBRATION</small></a><nav><a href="#invitation">Invitation</a><a href="#celebrations">Celebrations</a><a href="#venue">Venue</a><a className="nav-rsvp" href="#rsvp">RSVP <ArrowUpRight size={14}/></a></nav></header>;
 }
 
 function Hero() {
@@ -40,7 +42,7 @@ function Hero() {
         <a className="gold-button" href="#invitation">Explore Wedding Celebrations <ArrowDown size={16}/></a>
       </div>
     </div>
-    <div className="hero-bottom"><span>AN INVITATION FILLED WITH LOVE</span><span>✦</span><span>GUJARATI WEDDING CELEBRATION</span></div>
+    {/* <div className="hero-bottom"><span>AN INVITATION FILLED WITH LOVE</span><span>✦</span><span>GUJARATI WEDDING CELEBRATION</span></div> */}
     <div className="petals" aria-hidden="true">{Array.from({length: 13}, (_,i)=><i key={i} style={{"--i":i}} />)}</div>
   </section>;
 }
@@ -99,7 +101,7 @@ function RSVP() {
 }
 
 function Footer() {
-  return <footer className="footer"><div className="footer-art"><img src="/radha-krishna.svg" alt="Radha and Krishna illustration"/></div><p className="small-blessing">॥ राधे राधे ॥</p><h2>Two hearts, one beautiful journey,<br/><em>and a lifetime of togetherness.</em></h2><p>With love and blessings, we await your presence.</p><div className="footer-names">{wedding.bride} <span>♥</span> {wedding.groom}</div><small>MADE WITH LOVE • {wedding.dateLabel}</small></footer>;
+  return <footer className="footer"><div className="footer-art"><img src="/radhakrish.png" alt="Radha and Krishna illustration"/></div><p className="small-blessing">॥ राधे राधे ॥</p><h2>Two hearts, one beautiful journey,<br/><em>and a lifetime of togetherness.</em></h2><p>With love and blessings, we await your presence.</p><div className="footer-names">{wedding.bride} <span>♥</span> {wedding.groom}</div><small>MADE WITH LOVE • {wedding.dateLabel}</small></footer>;
 }
 
 function MusicToggle() {

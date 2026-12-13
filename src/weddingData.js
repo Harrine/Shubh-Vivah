@@ -7,7 +7,7 @@ export const wedding = {
   venue: "The Vishwakarma Celebration Hall",
   address: "Top 3 Circle , Vishwakarma Celebration Hall, Bhavnagar, Gujarat 364004, India",
   mapsQuery: "The Vishwakarma Celebration Hall Gujarat India",
-  familyNames: "The [Dodiya Family] & [Jilka Family]",
+  familyNames: "The [Dodiya Family]",
   events: [
     { day: "DAY 1", dayTitle: "Celebration of Traditions", name: "Mandap Mahurat", date: "17 February 2027", time: "09:00 AM onwards", venue: "At the family residence", description: "With sacred prayers and the blessings of Lord Ganesha, we begin the wedding festivities beneath a beautifully adorned mandap.", symbol: "✺", theme: "mandap" },
     { day: "DAY 1", dayTitle: "Celebration of Traditions", name: "Haldi Ceremony", date: "17 February 2027", time: "11:30 AM onwards", venue: "At the family residence", description: "A joyful celebration of sunshine, laughter and turmeric — surrounded by marigolds, music and the warmth of family.", symbol: "❋", theme: "haldi" },
